@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR" id="top">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apoie minha faculdade — PIX</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <meta
+      name="description"
+      content="Ajude a custear minha faculdade de Engenharia de Software via PIX."
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo">ES</div>
+          <div>
+            <div class="brand-title">Apoie minha jornada</div>
+            <div class="brand-subtitle">Engenharia de Software</div>
+          </div>
+        </div>
+
+        <a class="btn ghost" href="#pix">Doar agora</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <div class="badge">Campanha pessoal • PIX rápido e seguro</div>
+
+            <h1>
+              Me ajude a continuar minha
+              <span class="highlight">faculdade de Engenharia de Software</span>
+              🙏
+            </h1>
+
+            <p class="lead">
+              Estou construindo meu futuro na tecnologia. Estou desenvolvendo um aplicativo para
+              socialização das pessoas em Brasília, buscando promover o melhor entretenimento para a população.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn primary" href="#pix">Quero ajudar com PIX</a>
+              <a class="btn secondary" href="#transparencia">Ver transparência</a>
+            </div>
+
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-title">Objetivo</div>
+                <div class="stat-value" id="goalLabel">R$ 1.500</div>
+              </div>
+              <div class="stat">
+                <div class="stat-title">Arrecadado</div>
+                <div class="stat-value" id="raisedLabel">R$ 0</div>
+              </div>
+              <div class="stat">
+                <div class="stat-title">Prazo</div>
+                <div class="stat-value">Este mês</div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+              </div>
+              <div class="progress-meta">
+                <span id="progressText">0% do objetivo</span>
+                <span id="progressNumbers">R$ 0 / R$ 1.500</span>
+              </div>
+            </div>
+
+            <div class="trust">
+              <div class="trust-item">✅ PIX direto (sem taxas)</div>
+              <div class="trust-item">✅ Qualquer valor ajuda</div>
+              <div class="trust-item">✅ Transparência no uso</div>
+            </div>
+          </div>
+
+          <div class="hero-right card">
+            <div class="card-title">Para que é essa ajuda?</div>
+            <ul class="list">
+              <li>Mensalidade / parcelas da faculdade</li>
+              <li>Internet, transporte e alimentação para estudar</li>
+              <li>Cursos e materiais (livros, plataformas, etc.)</li>
+              <li>Projetos e ferramentas (domínio, hospedagem, etc.)</li>
+            </ul>
+
+            <div class="divider"></div>
+
+            <div class="note">
+              <strong>Promessa:</strong> vou atualizar os apoiadores sobre minha evolução (projetos,
+              estudos e conquistas) e manter transparência com o que for arrecadado.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pix">
+        <div class="container section-grid">
+          <div>
+            <h2>Doação via PIX</h2>
+            <p class="muted">
+              Você pode doar usando a chave PIX abaixo ou escanear o QR Code.
+            </p>
+
+            <div class="pix-box">
+              <div class="pix-row">
+                <div>
+                  <div class="pix-label">Chave PIX</div>
+                  <div class="pix-key" id="pixKey">SUA_CHAVE_PIX_AQUI</div>
+                </div>
+
+                <button class="btn primary" id="copyBtn" type="button">
+                  Copiar chave
+                </button>
+              </div>
+
+              <div class="pix-hint" id="copyHint" aria-live="polite"></div>
+            </div>
+
+            <div class="tips">
+              <div class="tip card">
+                <div class="tip-title">Sugestões de valor</div>
+                <div class="chips">
+                  <button class="chip" data-amount="10">R$ 10</button>
+                  <button class="chip" data-amount="25">R$ 25</button>
+                  <button class="chip" data-amount="50">R$ 50</button>
+                  <button class="chip" data-amount="100">R$ 100</button>
+                </div>
+                <div class="small muted">
+                  (Você doa qualquer valor; isso é só uma referência.)
+                </div>
+              </div>
+
+              <div class="tip card">
+                <div class="tip-title">Mensagem opcional</div>
+                <div class="small muted">
+                  Se quiser, mande “Força nos estudos!” na descrição do PIX 🙂
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card qr-card">
+            <div class="card-title">QR Code PIX</div>
+            <div class="qr-wrap">
+              <!-- Troque a imagem abaixo pelo seu QR Code -->
+              <img
+                src="./qrcode-pix.png"
+                alt="QR Code do PIX"
+                class="qr"
+                onerror="this.style.display='none'; document.getElementById('qrFallback').style.display='block';"
+              />
+             <div id="qrFallback" class="qr-fallback" style="display: none; text-align: center;">
+  <p style="margin-bottom: 12px;">
+    Não foi possível carregar o QR Code automaticamente.
+  </p>
+
+  <img
+    src="../public/qr-code-plus.png"
+    alt="QR Code PIX"
+    style="max-width: 220px; border-radius: 12px;"
+  />
+
+  <p style="margin-top: 12px; font-size: 12px;">
+    Se preferir, use a <strong>chave PIX</strong> acima.
+  </p>
+</div>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="small muted">
+              Nome do beneficiário: <strong>SEU NOME AQUI</strong><br />
+              Cidade/UF: <strong>Brasília/DF</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="transparencia">
+        <div class="container">
+          <h2>Transparência</h2>
+          <p class="muted">
+            Você pode deixar essa parte pública para mostrar exatamente como o dinheiro será usado.
+          </p>
+
+          <div class="cards-3">
+            <div class="card">
+              <div class="card-title">Meta</div>
+              <p>
+                Arrecadar <strong>R$ 1.500</strong> para apoiar custos acadêmicos deste mês.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card-title">Como será usado</div>
+              <ul class="list">
+                <li>Faculdade: R$ 1.000</li>
+                <li>Transporte/Internet: R$ 300</li>
+                <li>Materiais/Cursos: R$ 200</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <div class="card-title">Prestação de contas</div>
+              <p>
+                Vou atualizar o status da meta e, quando possível, compartilhar comprovantes
+                (ocultando dados sensíveis).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container">
+          <h2>Perguntas frequentes</h2>
+
+          <details class="qa">
+            <summary>Qualquer valor ajuda mesmo?</summary>
+            <div class="qa-body">
+              Sim! Pequenas doações somadas fazem uma grande diferença.
+            </div>
+          </details>
+
+          <details class="qa">
+            <summary>O PIX tem taxa?</summary>
+            <div class="qa-body">
+              Normalmente não. É uma das formas mais simples e rápidas.
+            </div>
+          </details>
+
+          <details class="qa">
+            <summary>Como posso divulgar pra ajudar?</summary>
+            <div class="qa-body">
+              Compartilhe o link com amigos, família e em redes sociais. Se quiser, eu também
+              monto uma versão pronta para Instagram (bio + story + post).
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div class="small muted">
+            © <span id="year"></span> • Campanha pessoal • Obrigado por apoiar 💙
+          </div>
+          <a class="small link" href="#top">Voltar ao topo</a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
